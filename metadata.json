@@ -1,0 +1,6 @@
+{
+  "name": "Prajeen M Portfolio",
+  "description": "An interactive, premium developer portfolio and real-time AI lab showcasing ML forecasting engines and Gemini models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
